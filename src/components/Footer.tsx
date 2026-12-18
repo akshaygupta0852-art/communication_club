@@ -73,13 +73,22 @@ export function Footer({ onNavigate, onOpenAdmin }: FooterProps) {
       <div className="border-t border-[#E5E0D8]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#5C564E]">
           <p>© {new Date().getFullYear()} Communication Club · Developed by Akshay Dadarya</p>
-          <button
-            type="button"
-            onClick={onOpenAdmin}
-            className="text-[#5C564E] hover:text-[#1B3B6F] underline underline-offset-4 cursor-pointer"
-          >
-            Admin Console
-          </button>
+          <div className="flex items-center gap-5">
+            <a
+              href="/communication-club-brand-guide.pdf"
+              download="communication-club-brand-guide.pdf"
+              className="text-[#5C564E] hover:text-[#1B3B6F] underline underline-offset-4"
+            >
+              Brand &amp; Design Guide (PDF)
+            </a>
+            <button
+              type="button"
+              onClick={onOpenAdmin}
+              className="text-[#5C564E] hover:text-[#1B3B6F] underline underline-offset-4 cursor-pointer"
+            >
+              Admin Console
+            </button>
+          </div>
         </div>
       </div>
     </footer>
