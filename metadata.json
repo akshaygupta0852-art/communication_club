@@ -1,0 +1,6 @@
+{
+  "name": "Communication Club",
+  "description": "College Communication Club platform under the First Year Department for daily English streaks, grammar curriculum, downloadable PDF guides, interactive practice, timed polls, tests, and weekly leaderboard. Founded by Akshay Dadarya and co-founded by Satyam Mishra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
